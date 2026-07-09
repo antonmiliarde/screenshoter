@@ -1,6 +1,9 @@
 # 📸 Skrinshoter
 
 **A production-grade Windows screenshot & screen-recording utility** with global hotkeys, region selection, inline annotation editor, and a freemium license backend.
+<img width="1414" height="1448" alt="image" src="https://github.com/user-attachments/assets/9bef8ca0-5f55-4ef0-8be3-67231c8798df" />
+
+
 
 Skrinshoter solves a practical desktop workflow problem: capture exactly what you need (region, window, monitor, or full desktop), copy it to the clipboard instantly, optionally annotate it, and record screen video with synchronized audio — all from the system tray, without leaving the app you are working in.
 
